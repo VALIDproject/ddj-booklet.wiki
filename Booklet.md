@@ -7,6 +7,7 @@ can find the references for this review and links to other project-related resou
 at the end of this document. This document addresses journalists and communicators
 who have little to no experience in the field of data-intensive newswork.
 
+
 ## Why data journalism?
 Data journalism is the systematic collection, analysis and visualization of structured
 information using algorithms and quantitative social science methods in the making
@@ -19,6 +20,7 @@ shared more frequently with others. However, data-intensive newswork is still ra
 as a daily practice in newsrooms, especially in smaller and medium-sized media
 organizations.
 
+
 ## Where to find inspiring examples of data journalism?
 Prototypical examples of data journalism include the Guardian's ‘[Afghan](https://www.theguardian.com/world/the-war-logs)’ and ‘[Iraq War Logs](https://www.theguardian.com/world/iraq-war-logs)’ or the ‘[Toxic Waters project](https://www.nytimes.com/interactive/projects/toxic-waters)’ from the New York Times, which examined
 pollution in American waters. Along more artistic lines there is the [Wall Street Journal´s rhyme analysis](http://graphics.wsj.com/hamilton/) of the Broadway musical ‘Hamilton’.
@@ -30,6 +32,7 @@ If you want to look for the latest best practice examples regarding data
 journalism check out the nominees for the Data Journalism Awards.</strong><br/>
 <a href=https://www.datajournalismawards.org>https://www.datajournalismawards.org</a></div>
 </div>
+
 
 ## What does successful collaboration in data journalism look like?
 Data journalism is often a much more collaborative effort than traditional journalism.
@@ -54,3 +57,72 @@ already have been answered.
 <small><sup><a name="myfootnote1">1</a></sup> A good place to start may be the local meetups of the Hacks/Hackers movement: https://hackshackers.
 com/ or look out for local initiatives such as http://ddj-monaco.de/.</small><br/>
 <small><sup><a name="myfootnote2">2</a></sup> Data Journalism Den (https://datajournalismden.org) provides both exchange as well as matchmaking for potential projects.</small>
+
+
+## What are suitable topics for data journalism projects?
+Data journalistic projects are carried out in a broad variety of topics, including (but not restricted to):
+
+- **Demographics** <br/>
+  Example: New Berliners and native Berliners by Berliner Morgenpost<br/>
+  [https://www.morgenpost.de/article136530429](https://www.morgenpost.de/article136530429)
+
+- **Crime** <br/>
+  Example: Crime in Context by The Marshall Project<br/>
+ [https://www.themarshallproject.org/2016/08/18/crime-in-context](https://www.themarshallproject.org/2016/08/18/crime-in-context)
+
+- **Politics** <br/>
+  Example: Electionland by ProPublica and The Electionland Coalition<br/>
+  [https://www.propublica.org/electionland](https://www.propublica.org/electionland)
+
+- **Business/economy/finances** <br/>
+  Example: The Panama Papers by International Consortium of Investigative Journalists<br/>
+  [https://www.icij.org/investigations/panama-papers/](https://www.icij.org/investigations/panama-papers/)
+
+- **Healthcare** <br/>
+  Example: Death & Dysfunction by NJ.com<br/>
+  [http://death.nj.com/](http://death.nj.com/)
+
+- **School/education**
+  Example: Education data to empower parents, pupils, educators & build accountability by Passmark<br/>
+  [http://passmark.org.za/](http://passmark.org.za/)
+
+- **Environment** <br/>
+  Example: How Much Hotter Is Your Hometown Than When You Were Born? by The New York Times<br/>
+  [https://nyti.ms/2MIIbH5](https://nyti.ms/2MIIbH5)
+
+- **Job/working conditions** <br/>
+  Example: The Jobless Rate for People Like You by The New York Times<br/>[https://archive.nytimes.com/www.nytimes.com/interactive/2009/11/06/business/economy/unemployment-lines.html](https://archive.nytimes.com/www.nytimes.com/interactive/2009/11/06/business/economy/unemployment-lines.html)
+
+- **Urban services and transportation** <br/>
+  Example: Bike Sharing Atlas by the University of Vienna<br/>
+  [http://bikesharingatlas.org](http://bikesharingatlas.org)
+
+- **Culture** <br/>
+  The Rhymes behind Hamilton by The Wall Street Journal<br/>
+  [http://graphics.wsj.com/hamilton/](http://graphics.wsj.com/hamilton/)
+
+- **Sports** <br/>
+  Example: LeBron James Scores 5,995th Playoff Point, Taking the Record From Michael Jordan by The New York Times<br/>
+  [https://nyti.ms/2s1yRz2](https://nyti.ms/2s1yRz2)
+
+
+## What are the data journalism workflows?
+There are two primary ways to start a data journalism story: (1) a dataset serves
+as the initial starting point for the story, (2) a dataset provides more information for
+a story topic that was already present. In case (2) the process for data journalists
+can be described as follows (Aitamurto, T., Sirkkunen, E. & Lehtonen, P. 2011):
+
+1. Identify the gist for the story and the potential role for the data in the story.
+   
+2. dentify and obtain the right datasets to respond to journalists’ questions (see chapter „Getting the Data“).
+
+3. Modify the data to make them ready for analysis — e.g., correcting errors in the datasets (see chapter „Preparing and Cleaning the Data“).
+
+4. Analyzing the data with the right tools and mashing the data with other datasets if relevant (see chapter „Analyzing the Data“).
+
+5. Produce the story: text, visualizations, interactive elements (see chapter „Build the Data Story and Visualize the Data“).
+
+6. Publish the datasets that were used in the analysis (see chapter „Publish the
+Product“).
+
+7. Invite readers to participate by reusing the data, commenting on and sharing the story through applications in social media and submitting more content through applications such as Facebook or Twitter.
