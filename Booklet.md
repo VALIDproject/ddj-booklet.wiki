@@ -126,3 +126,83 @@ can be described as follows (Aitamurto, T., Sirkkunen, E. & Lehtonen, P. 2011):
 Product“).
 
 7. Invite readers to participate by reusing the data, commenting on and sharing the story through applications in social media and submitting more content through applications such as Facebook or Twitter.
+
+
+### Getting the Data
+Data can, for instance, be obtained from the following sources:
+
+- **Open government data portals / pan-national organizations** <br/>
+  Many governments on national or regional levels as well as pan-national organizations (such as the European Union or the various agencies of the United Nations) run their own Open Government Data portals or initiatives.
+
+<div style="display: flex;">
+<div style="background-color: #FABD3D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
+European Data Portal: <a href=https://www.europeandataportal.eu>https://www.europeandataportal.eu</a><br/>
+OECD: <a href="http://stats.oecd.org/">http://stats.oecd.org/</a><br/>
+World Bank: <a href="http://data.worldbank.org/">http://data.worldbank.org/</a><br/>
+UNHCR: <a href="http://popstats.unhcr.org/en/overview">http://popstats.unhcr.org/en/overview</a><br/>
+WHO: <a href="http://www.who.int/gho/en/">http://www.who.int/gho/en/</a><br/>
+Open Government Data for Austria: <a href="http://data.gv.at">http://data.gv.at</a>
+</div>
+</div>
+<br/>
+
+- **Freedom of Information Request / Access to Information Request** <br/>
+  Freedom of Information (FOI) is a fundamental right to public access to documents and files of public administration. Within this framework, for example, offices and authorities may be obliged to publish their files and procedures (principle of public access) or to make them accessible (administrative transparency) and to define binding quality standards for access for this purpose.
+
+<div style="display: flex;">
+<div style="background-color: #FABD3D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
+There are countries which issued Freedom of Information Acts, e.g.<br/>
+<ul>
+    <li>USA: <a href="https://www.foia.gov/">https://www.foia.gov/</a></li>
+    <li>Great Britain: <a href="https://ico.org.uk/">https://ico.org.uk/</a></li>
+    <li>Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a></li>
+</ul>
+</div>
+</div>
+<br/>
+
+- **Journalist’s own research** (compiling surveys, polls etc.)<br/>
+  In case no suitable dataset is at hand journalists can use their own network or even their media organization’s audience to collect data by using a survey. In this case, the audience's interest in the results can also be presupposed.
+
+- **Crowdsourcing: Collecting data from the audience or engaging them in a
+topic**<br/>
+  The potential audience itself can offer valuable support in gathering data through crowdsourcing activities. The crowdsourcing campaign is at the same time a pre-test to see if there is enough interest in a particular subject and can help to build trust with the readers.
+
+<div style="display: flex;">
+<div style="background-color: #43AE7D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
+Free the files: <a href="https://www.propublica.org/series/free-the-files">https://www.propublica.org/series/free-the-files</a>
+</div>
+</div>
+<br/>
+
+- **Leaks** <br/>
+  Leaks of unpublished documents by both governmental and non-governmental organizations have become a major resource for data journalistic projects.
+
+<div style="display: flex;">
+<div style="background-color: #43AE7D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
+Iraq – the war logs: <a href="https://www.theguardian.com/world/iraq-war-logs">https://www.theguardian.com/world/iraq-war-logs</a><br/>
+Panama Papers: <a href="https://www.icij.org/investigations/panama-papers/">https://www.icij.org/investigations/panama-papers/</a>
+</div>
+</div>
+<br/>
+
+- **Non-commercial organizations: universities, research institutions, NGOs
+etc.** <br/>
+Numerous organizations publish a variety of data sources which can be used for
+journalistic analysis. Journalists can also draw from data compiled for academic
+research provided through data archives.
+
+<div style="display: flex;">
+<div style="background-color: #FABD3D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIP:<br/></strong>
+The Austrian Social Science Data Archive: <a href="https://aussda.at">https://aussda.at</a>
+</div>
+</div>
+<br/>
+
+- **Companies** <br/>
+  Data from companies include annual reports, market research etc. Data journalists sometimes voice scepticism concerning the reliability of these datasets. It is advisable to check the circumstances and the methods of data collection before completely relying on it.
