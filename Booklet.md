@@ -1,24 +1,10 @@
 ## Preface
 This document represents a practical summary from experiences and results
-gained during the research project “VALiD - Visual Analytics in Data-Driven Journalism”.
-It addresses some of the major issues around data journalism practice. A
-large part is taken from a review of the research literature review on this topic. You
-can find the references for this review and links to other project-related resources
-at the end of this document. This document addresses journalists and communicators
-who have little to no experience in the field of data-intensive newswork.
+gained during the research project “VALiD - Visual Analytics in Data-Driven Journalism”. It addresses some of the major issues around data journalism practice. A large part is taken from a review of the research literature review on this topic. You can find the references for this review and links to other project-related resources at the end of this document. This document addresses journalists and communicators who have little to no experience in the field of data-intensive newswork.
 
 
 ## Why data journalism?
-Data journalism is the systematic collection, analysis and visualization of structured
-information using algorithms and quantitative social science methods in the making
-and presentation of news stories. Many see this phenomenon as journalism’s response
-to an increasingly data-dependent society. Data journalism is also seen by
-many media experts as one of the key elements of the future of journalism. Compared
-to ‘ordinary’ text journalism, it provides additional value for recipients. The
-reader’s time spent on data-intensive projects is usually longer and data stories are
-shared more frequently with others. However, data-intensive newswork is still rare
-as a daily practice in newsrooms, especially in smaller and medium-sized media
-organizations.
+Data journalism is the systematic collection, analysis and visualization of structured information using algorithms and quantitative social science methods in the making and presentation of news stories. Many see this phenomenon as journalism’s response to an increasingly data-dependent society. Data journalism is also seen by many media experts as one of the key elements of the future of journalism. Compared to ‘ordinary’ text journalism, it provides additional value for recipients. The reader’s time spent on data-intensive projects is usually longer and data stories are shared more frequently with others. However, data-intensive newswork is still rare as a daily practice in newsrooms, especially in smaller and medium-sized media organizations.
 
 
 ## Where to find inspiring examples of data journalism?
@@ -35,23 +21,9 @@ journalism check out the nominees for the Data Journalism Awards.</strong><br/>
 
 
 ## What does successful collaboration in data journalism look like?
-Data journalism is often a much more collaborative effort than traditional journalism.
-Numerous experts help to produce the final piece, as usually there is no
-“data journalist” working on his or her own. In many cases, a team of at least three
-experts has proven most promising in practice: a programmer, a designer and an
-author. Complementary backgrounds are key for such an interdisciplinary multimedia
-project. Open collaboration between these disciplines has turned out to make
-the end product easier to use and more understandable for the reader.
-Cross-disciplinary collaboration and mutual support are essential in data journalism
-and happen also between different media outlets. So whenever data skills are
-coming to an end, one should try to find out who might have these skills or try to
-connect with other data journalists (e.g. at meetups<sup>[1](#myfootnote1)</sup> or data journalism communities<sup>[2](#myfootnote1)</sup>).
-Also, technical problems or questions concerning content are shared on
-platforms such as the messaging service Twitter. Twitter is a central dissemination
-and feedback channel where the hashtag #ddj is used to connect people interested
-in the subject. For technical issues, the Q&A site [Stack Overflow](https://stackoverflow.com/) might also
-be the place to go and ask your question or search for similar questions that might
-already have been answered.
+Data journalism is often a much more collaborative effort than traditional journalism. Numerous experts help to produce the final piece, as usually there is no “data journalist” working on his or her own. In many cases, a team of at least three experts has proven most promising in practice: a programmer, a designer and an author. Complementary backgrounds are key for such an interdisciplinary multimedia project. Open collaboration between these disciplines has turned out to make the end product easier to use and more understandable for the reader.
+Cross-disciplinary collaboration and mutual support are essential in data journalism and happen also between different media outlets. So whenever data skills are coming to an end, one should try to find out who might have these skills or try to connect with other data journalists (e.g. at meetups<sup>[1](#myfootnote1)</sup> or data journalism communities<sup>[2](#myfootnote1)</sup>). Also, technical problems or questions concerning content are shared on
+platforms such as the messaging service Twitter. Twitter is a central dissemination and feedback channel where the hashtag #ddj is used to connect people interested in the subject. For technical issues, the Q&A site [Stack Overflow](https://stackoverflow.com/) might also be the place to go and ask your question or search for similar questions that might already have been answered.
 <br/>
 
 <small><sup><a name="myfootnote1">1</a></sup> A good place to start may be the local meetups of the Hacks/Hackers movement: https://hackshackers.
@@ -154,14 +126,11 @@ Open Government Data for Austria: <a href="http://data.gv.at">http://data.gv.at<
 <div style="background-color: #FABD3D; flex: 0.02"></div>
 <div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
 There are countries which issued Freedom of Information Acts, e.g.<br/>
-<ul>
-    <li>USA: <a href="https://www.foia.gov/">https://www.foia.gov/</a></li>
-    <li>Great Britain: <a href="https://ico.org.uk/">https://ico.org.uk/</a></li>
-    <li>Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a></li>
-</ul>
+USA: <a href="https://www.foia.gov/">https://www.foia.gov/</a><br/>
+Great Britain: <a href="https://ico.org.uk/">https://ico.org.uk/</a><br/>
+Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a><br/>
 </div>
 </div>
-<br/>
 
 - **Journalist’s own research** (compiling surveys, polls etc.)<br/>
   In case no suitable dataset is at hand journalists can use their own network or even their media organization’s audience to collect data by using a survey. In this case, the audience's interest in the results can also be presupposed.
@@ -206,3 +175,130 @@ The Austrian Social Science Data Archive: <a href="https://aussda.at">https://au
 
 - **Companies** <br/>
   Data from companies include annual reports, market research etc. Data journalists sometimes voice scepticism concerning the reliability of these datasets. It is advisable to check the circumstances and the methods of data collection before completely relying on it.
+
+### Preparing and Cleaning the Data
+In order to be able to explore, analyze, or visualize data, it needs to be available in a structured, machine-readable format (e.g. CSV, XLS, JSON, XML, plain text etc.). However, even where access to data is in principle possible, it is often not given in forms and formats that allow for an easy processing with computer tools. A prototypical example of this is the publication of data in form of PDF reports, where it is very difficult to extract the data in a machine-readable format. In these cases, technical methods such as data scraping or data mining need to be applied.
+
+<div style="display: flex;">
+<div style="background-color: #36B6E5; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>PRACTICAL TIP:<br/></strong>
+Extracting Data from PDFs:<br/>
+<a href="http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html">http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html</a>
+</div>
+</div>
+<br/>
+
+Having obtained the right datasets they have to be filtered and/or segments selected which are relevant for the story. Furthermore, datasets almost always include errors. Journalists have to clean them up before drawing conclusions.
+
+### Analyzing the Data
+An essential element when analyzing complex datasets is the use of Visual Analytics (VA) in order to identify patterns or outliers with the goal of finding a story within the data. Analyzing data may range from simply comparing values (e.g. the number of men vs. the number of women) to changes over time (e.g. temperature over time) to sophisticated statistical methods, data mining etc. An often applied method, especially for investigating social-media data, is social-network analysis. Some methodologies even allow the analysis of large amounts of unstructured data such as text (e.g. sentiment analysis).
+
+<div style="display: flex;">
+<div style="background-color: #36B6E5; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>See tools for data analysis in the Data Journalism Toolbox at the end of
+this document.</strong>
+</div>
+</div>
+<br/>
+
+### Build the Data Story and Visualize the Data
+A key element of data journalism is the visualization of the data. Numerous helpful and free tools exist that can help journalists produce appealing graphics and visualizations by themselves without the help of professionals such as designers or programmers. There are lots of different ways to present your data. Most commonly, data stories are visualized with one or more of the following:
+<table>
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>(Static) pictures</td>
+    <td>Timelines</td>
+  </tr>
+  <tr>
+    <td>(Simple static) charts</td>
+    <td>Animated visualisations</td>
+  </tr>
+  <tr>
+    <td>Maps (static or interactive)</td>
+    <td>Lists</td>
+  </tr>
+    <tr>
+    <td>Tables</td>
+    <td>Sound and video</td>
+  </tr>
+  </tr>
+    <tr>
+    <td>Networks</td>
+    <td>...</td>
+  </tr>
+  </tr>
+    <tr>
+    <td>Infographics</td>
+  </tr>
+</table>
+
+When designing an interactive infographic several factors have to be taken into
+account. Psychological research on visual salience found that exceptions from the norm attract the viewer’s attention and can be used as a stylistic device. It is also recommended to start the visualization process with a storyboard, which illustrates the graphic as a sequence of arranged images. This helps journalists and developers in their communication with each other as well as the production process. Other useful resources for projects are wireframes, sketches and drafts drawn on a computer. Those shall help to better integrate the view of the end user into the concept of the visualization.
+
+An important step in building a visualization for a story is how to balance open
+exploration with a “prescriptive narrative approach”. Although data journalism is often associated with exploratory visualizations, guided narration still seems to be preferred by the majority of readers. Such guidance can be provided through animated transitions between pre-defined views with text annotations highlighting the relevant insights. These data stories can progress as the reader scrolls down, clicks on a button or even automatically such as in a video. Often the individual views of such a story allow the reader to explore further for more details.
+
+<div style="display: flex;">
+<div style="background-color: #43AE7D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
+Free the files: <a href="https://www.propublica.org/series/free-the-files">https://www.propublica.org/series/free-the-files</a>
+</div>
+</div>
+<br/>
+
+<div style="display: flex;">
+<div style="background-color: #36B6E5; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>See tools for data vizualizations in the Data Journalism Toolbox at the
+end of this document.</strong>
+</div>
+</div>
+<br/>
+
+### Revising and Editing
+
+Before visualizations are published, (internal) user tests should be performed to ensure a high level of usability as well as other feedback loops, also taking into account the question of accessibility, e.g. for visually impaired users. A further important step is the adaption of visualizations for different platforms, operating systems, browsers and also mobile use.
+
+### Publish the Product
+
+Data stories need to be highlighted to get the attention they deserve. A prominent display on the welcome page of the medium as well as sharing it via social media is important. In addition, the placement on the website should not be underestimated. A prominent setup is important as pageviews, retention time and the number of viewers are central metrics for measuring the success of data-driven projects.
+
+### Open Data
+Online journalism, in general, facilitates interactivity and engagement. In data journalism, after publishing the projects, the data teams often publish the raw datasets or the source code of their programs (e.g. on [GitHub](https://github.com/)). In case the dataset you use for your analysis is not yet public, it is recommended that you publish it if no legal reasons speak against it. This also contributes to the transparency of your work and increases trust among your audience.
+
+
+## Where to pick up data journalism skills?
+If you want to pick up data journalism skills look for training in one (or more)of these areas:
+
+- Digital journalism
+- Structured journalism & knowledge representation
+- Web programming (e.g. JavaScript)/development for the cloud
+- Data visualization/infographics
+- Data analysis
+- Data mining
+- Text mining (e.g. NLP)
+- Network analysis
+- Web design
+
+As a lot of data journalistic projects are development projects, skills for (agile) project management are also highly recommended. However, journalistic skills are still the vital key element in data journalism and serve as a basis for all data stories.
+
+<div style="display: flex;">
+<div style="background-color: #FABD3D; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
+National Institute for Computer Assisted Reporting (NICAR) offers a range of
+training activities from workshops, conferences to online training: <a href="https://ire.org">https://ire.org</a><br/><br/>
+A free online course on data journalism can be found on the learning platform
+<a href="https://learno.net/courses/doing-journalism-with-data-first-steps-skills-andtools">https://learno.net/courses/doing-journalism-with-data-first-steps-skills-andtools</a><br/><br/>
+The research center CORRECTIV offers an online course for local journalists
+(In German): <a href="https://correctiv.org/bildung/ddj/datenjournalismus-fuer-lokalreporter/">https://correctiv.org/bildung/ddj/datenjournalismus-fuer-lokalreporter/</a>
+einfuehrung-was-ist-datenjournalismus/<br/><br/>
+The association DOSSIER: Academy is offering training on data journalism
+skills (in German). Check out the next dates at <a href="https://academy.dossier.at/">https://academy.dossier.at/</a>
+</div>
+</div>
+
+
+## Data Journalism Toolbox
+### Data Sources
