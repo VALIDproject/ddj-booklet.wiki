@@ -455,6 +455,9 @@ Journalism Awards 2013–2016. Journalism: Theory, Practice & Criticism,
 <br />
 <br />
 <br />
----
+
+***
+
 <center><a href="www.validproject.at">www.validproject.at</a></center>
----
+
+***
