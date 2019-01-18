@@ -19,7 +19,7 @@ project no. 845598.
 ___
 
 ## Contents
-### [Preface]()
+### [Preface](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#preface)
 ### [Why data journalism?]()
 ### [Where to find inspiring examples of data journalism?]()
 ### [What does successful collaboration in data journalism look like?]()
