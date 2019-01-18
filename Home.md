@@ -24,7 +24,7 @@ ___
 ### [Where to find inspiring examples of data journalism?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#where-to-find-inspiring-examples-of-data-journalism)
 ### [What does successful collaboration in data journalism look like?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#what-does-successful-collaboration-in-data-journalism-look-like)
 ### [What are suitable topics for data journalism projects?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#what-are-suitable-topics-for-data-journalism-projects)
-### [What are the data journalism workflows?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#what-are-the-data-journalsim-workflows)
+### [What are the data journalism workflows?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#what-are-the-data-journalism-workflows)
 ### [Where to pick up data journalism skills?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#where-to-pick-up-data-journalism-skills)
 ### [Data Journalism Toolbox](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#data-journalism-toolbox)
 ### [Glossary](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#glossary)
