@@ -11,14 +11,12 @@ Data journalism is the systematic collection, analysis and visualization of stru
 Prototypical examples of data journalism include the Guardian's ‘[Afghan](https://www.theguardian.com/world/the-war-logs)’ and ‘[Iraq War Logs](https://www.theguardian.com/world/iraq-war-logs)’ or the ‘[Toxic Waters project](https://www.nytimes.com/interactive/projects/toxic-waters)’ from the New York Times, which examined
 pollution in American waters. Along more artistic lines there is the [Wall Street Journal´s rhyme analysis](http://graphics.wsj.com/hamilton/) of the Broadway musical ‘Hamilton’.
 
-<div style="display: flex;">
-<div style="background-color: #FABD3D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIP:<br/>
-If you want to look for the latest best practice examples regarding data
-journalism check out the nominees for the Data Journalism Awards.</strong><br/>
-<a href=https://www.datajournalismawards.org>https://www.datajournalismawards.org</a></div>
-</div>
-
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
+        LINK TIP:<br/>If you want to look for the latest best practice examples regarding data journalism check out the nominees for the Data Journalism awards. <a href=https://www.datajournalismawards.org>https://www.datajournalismawards.org</td>
+    </tr>
+</table>
 
 ## What does successful collaboration in data journalism look like?
 Data journalism is often a much more collaborative effort than traditional journalism. Numerous experts help to produce the final piece, as usually there is no “data journalist” working on his or her own. In many cases, a team of at least three experts has proven most promising in practice: a programmer, a designer and an author. Complementary backgrounds are key for such an interdisciplinary multimedia project. Open collaboration between these disciplines has turned out to make the end product easier to use and more understandable for the reader.
