@@ -14,7 +14,7 @@ pollution in American waters. Along more artistic lines there is the [Wall Stree
 <table>
     <tr>
         <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
-        LINK TIP:<br/>If you want to look for the latest best practice examples regarding data journalism check out the nominees for the Data Journalism awards. <a href=https://www.datajournalismawards.org>https://www.datajournalismawards.org</td>
+        <b>LINK TIP:<br/>If you want to look for the latest best practice examples regarding data journalism check out the nominees for the Data Journalism awards.</b> <a href=https://www.datajournalismawards.org>https://www.datajournalismawards.org</td>
     </tr>
 </table>
 
@@ -104,31 +104,36 @@ Data can, for instance, be obtained from the following sources:
 - **Open government data portals / pan-national organizations** <br/>
   Many governments on national or regional levels as well as pan-national organizations (such as the European Union or the various agencies of the United Nations) run their own Open Government Data portals or initiatives.
 
-<div style="display: flex;">
-<div style="background-color: #FABD3D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
-European Data Portal: <a href=https://www.europeandataportal.eu>https://www.europeandataportal.eu</a><br/>
-OECD: <a href="http://stats.oecd.org/">http://stats.oecd.org/</a><br/>
-World Bank: <a href="http://data.worldbank.org/">http://data.worldbank.org/</a><br/>
-UNHCR: <a href="http://popstats.unhcr.org/en/overview">http://popstats.unhcr.org/en/overview</a><br/>
-WHO: <a href="http://www.who.int/gho/en/">http://www.who.int/gho/en/</a><br/>
-Open Government Data for Austria: <a href="http://data.gv.at">http://data.gv.at</a>
-</div>
-</div>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
+        <b>LINK TIPS:</b><br/>
+        European Data Portal: <a href=https://www.europeandataportal.eu>https://www.europeandataportal.eu</a><br/>
+        ECD: <a href="http://stats.oecd.org/">http://stats.oecd.org/</a><br/>
+        World Bank: <a href="http://data.worldbank.org/">http://data.worldbank.org/</a><br/>
+        UNHCR: <a href="http://popstats.unhcr.org/en/overview">http://popstats.unhcr.org/en/overview</a><br/>
+        WHO: <a href="http://www.who.int/gho/en/">http://www.who.int/gho/en/</a><br/>
+        Open Government Data for Austria: <a href="http://data.gv.at">http://data.gv.at</a>
+        </td>
+    </tr>
+</table>
 <br/>
+
 
 - **Freedom of Information Request / Access to Information Request** <br/>
   Freedom of Information (FOI) is a fundamental right to public access to documents and files of public administration. Within this framework, for example, offices and authorities may be obliged to publish their files and procedures (principle of public access) or to make them accessible (administrative transparency) and to define binding quality standards for access for this purpose.
 
-<div style="display: flex;">
-<div style="background-color: #FABD3D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
-There are countries which issued Freedom of Information Acts, e.g.<br/>
-USA: <a href="https://www.foia.gov/">https://www.foia.gov/</a><br/>
-Great Britain: <a href="https://ico.org.uk/">https://ico.org.uk/</a><br/>
-Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a><br/>
-</div>
-</div>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
+        <b>LINK TIPS:</b><br/>
+        There are countries which issued Freedom of Information Acts, e.g.<br/>
+        USA: <a href="https://www.foia.gov/">https://www.foia.gov/</a><br/>
+        Great Britain: <a href="https://ico.org.uk/">https://ico.org.uk/</a><br/>
+        Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a><br/>
+        </td>
+    </tr>
+</table>
 
 - **Journalist’s own research** (compiling surveys, polls etc.)<br/>
   In case no suitable dataset is at hand journalists can use their own network or even their media organization’s audience to collect data by using a survey. In this case, the audience's interest in the results can also be presupposed.
@@ -137,25 +142,27 @@ Germany: <a href="https://www.bfdi.bund.de">https://www.bfdi.bund.de</a><br/>
 topic**<br/>
   The potential audience itself can offer valuable support in gathering data through crowdsourcing activities. The crowdsourcing campaign is at the same time a pre-test to see if there is enough interest in a particular subject and can help to build trust with the readers.
 
-<div style="display: flex;">
-<div style="background-color: #43AE7D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
-Free the files: <a href="https://www.propublica.org/series/free-the-files">https://www.propublica.org/series/free-the-files</a>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/43AE7D/000000?text=+">
+        <b>EXAMPLE:</b><br/>
+        Free the files: <a href="https://www.propublica.org/series/free-the-files">https://www.propublica.org/series/free-the-files</a>
+        </td>
+    </tr>
+</table>
 
 - **Leaks** <br/>
   Leaks of unpublished documents by both governmental and non-governmental organizations have become a major resource for data journalistic projects.
 
-<div style="display: flex;">
-<div style="background-color: #43AE7D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
-Iraq – the war logs: <a href="https://www.theguardian.com/world/iraq-war-logs">https://www.theguardian.com/world/iraq-war-logs</a><br/>
-Panama Papers: <a href="https://www.icij.org/investigations/panama-papers/">https://www.icij.org/investigations/panama-papers/</a>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/43AE7D/000000?text=+">
+        <b>EXAMPLE:</b><br/>
+        Iraq – the war logs: <a href="https://www.theguardian.com/world/iraq-war-logs">https://www.theguardian.com/world/iraq-war-logs</a><br/>
+        Panama Papers: <a href="https://www.icij.org/investigations/panama-papers/">https://www.icij.org/investigations/panama-papers/</a>
+        </td>
+    </tr>
+</table>
 
 - **Non-commercial organizations: universities, research institutions, NGOs
 etc.** <br/>
@@ -163,13 +170,14 @@ Numerous organizations publish a variety of data sources which can be used for
 journalistic analysis. Journalists can also draw from data compiled for academic
 research provided through data archives.
 
-<div style="display: flex;">
-<div style="background-color: #FABD3D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIP:<br/></strong>
-The Austrian Social Science Data Archive: <a href="https://aussda.at">https://aussda.at</a>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
+        <b>LINK TIP:</b><br/>
+        The Austrian Social Science Data Archive: <a href="https://aussda.at">https://aussda.at</a>
+        </td>
+    </tr>
+</table>
 
 - **Companies** <br/>
   Data from companies include annual reports, market research etc. Data journalists sometimes voice scepticism concerning the reliability of these datasets. It is advisable to check the circumstances and the methods of data collection before completely relying on it.
@@ -177,27 +185,28 @@ The Austrian Social Science Data Archive: <a href="https://aussda.at">https://au
 ### Preparing and Cleaning the Data
 In order to be able to explore, analyze, or visualize data, it needs to be available in a structured, machine-readable format (e.g. CSV, XLS, JSON, XML, plain text etc.). However, even where access to data is in principle possible, it is often not given in forms and formats that allow for an easy processing with computer tools. A prototypical example of this is the publication of data in form of PDF reports, where it is very difficult to extract the data in a machine-readable format. In these cases, technical methods such as data scraping or data mining need to be applied.
 
-<div style="display: flex;">
-<div style="background-color: #36B6E5; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>PRACTICAL TIP:<br/></strong>
-Extracting Data from PDFs:<br/>
-<a href="http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html">http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html</a>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/36B6E5/000000?text=+">
+        <b>PRACTICAL TIP:</b><br/>
+        Extracting Data from PDFs:<br/>
+        <a href="http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html">http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-frompdfs.html</a>
+        </td>
+    </tr>
+</table>
 
 Having obtained the right datasets they have to be filtered and/or segments selected which are relevant for the story. Furthermore, datasets almost always include errors. Journalists have to clean them up before drawing conclusions.
 
 ### Analyzing the Data
 An essential element when analyzing complex datasets is the use of Visual Analytics (VA) in order to identify patterns or outliers with the goal of finding a story within the data. Analyzing data may range from simply comparing values (e.g. the number of men vs. the number of women) to changes over time (e.g. temperature over time) to sophisticated statistical methods, data mining etc. An often applied method, especially for investigating social-media data, is social-network analysis. Some methodologies even allow the analysis of large amounts of unstructured data such as text (e.g. sentiment analysis).
 
-<div style="display: flex;">
-<div style="background-color: #36B6E5; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>See tools for data analysis in the Data Journalism Toolbox at the end of
-this document.</strong>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/36B6E5/000000?text=+">
+        <b>See tools for data analysis in the Data Journalism Toolbox at the end of this document.</b>
+        </td>
+    </tr>
+</table>
 
 ### Build the Data Story and Visualize the Data
 A key element of data journalism is the visualization of the data. Numerous helpful and free tools exist that can help journalists produce appealing graphics and visualizations by themselves without the help of professionals such as designers or programmers. There are lots of different ways to present your data. Most commonly, data stories are visualized with one or more of the following:
@@ -239,21 +248,23 @@ account. Psychological research on visual salience found that exceptions from th
 An important step in building a visualization for a story is how to balance open
 exploration with a “prescriptive narrative approach”. Although data journalism is often associated with exploratory visualizations, guided narration still seems to be preferred by the majority of readers. Such guidance can be provided through animated transitions between pre-defined views with text annotations highlighting the relevant insights. These data stories can progress as the reader scrolls down, clicks on a button or even automatically such as in a video. Often the individual views of such a story allow the reader to explore further for more details.
 
-<div style="display: flex;">
-<div style="background-color: #43AE7D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>EXAMPLE:<br/></strong>
-Free the files: <a href="https://www.propublica.org/series/free-the-files">https://www.propublica.org/series/free-the-files</a>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/43AE7D/000000?text=+">
+        <b>EXAMPLE:</b><br/>
+        New York Times, LeBron Career Playoff Point Record: <a href="https://nyti.ms/2s1yRz2">https://nyti.ms/2s1yRz2</a>
+        </td>
+    </tr>
+</table>
 
-<div style="display: flex;">
-<div style="background-color: #36B6E5; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>See tools for data vizualizations in the Data Journalism Toolbox at the
-end of this document.</strong>
-</div>
-</div>
-<br/>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/36B6E5/000000?text=+">
+        <b>See tools for data vizualizations in the Data Journalism Toolbox at the end of this document.</b>
+        </td>
+    </tr>
+</table>
+
 
 ### Revising and Editing
 
@@ -282,9 +293,10 @@ If you want to pick up data journalism skills look for training in one (or more)
 
 As a lot of data journalistic projects are development projects, skills for (agile) project management are also highly recommended. However, journalistic skills are still the vital key element in data journalism and serve as a basis for all data stories.
 
-<div style="display: flex;">
-<div style="background-color: #FABD3D; flex: 0.02"></div>
-<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>LINK TIPS:<br/></strong>
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/FABD3D/000000?text=+">
+        <b>LINK TIPS:</b><br/>
 National Institute for Computer Assisted Reporting (NICAR) offers a range of
 training activities from workshops, conferences to online training: <a href="https://ire.org">https://ire.org</a><br/><br/>
 A free online course on data journalism can be found on the learning platform
@@ -294,8 +306,9 @@ The research center CORRECTIV offers an online course for local journalists
 einfuehrung-was-ist-datenjournalismus/<br/><br/>
 The association DOSSIER: Academy is offering training on data journalism
 skills (in German). Check out the next dates at <a href="https://academy.dossier.at/">https://academy.dossier.at/</a>
-</div>
-</div>
+        </td>
+    </tr>
+</table>
 
 
 ## Data Journalism Toolbox
@@ -343,14 +356,22 @@ skills (in German). Check out the next dates at <a href="https://academy.dossier
 - National Institute for Computer Assisted Reporting (NICAR): [https://ire.org](https://ire.org)
 - SAGE Campus: [https://campus.sagepub.com](https://campus.sagepub.com)
 
-<div style="display: flex;">
+<table>
+    <tr>
+        <td><img src="https://placehold.it/15x15/36B6E5/000000?text=+">
+        <b>READING TIP:</b><br/>
+        A good place for next steps on data journalism is the Data Journalism Handbook which can be found online at <a href="https://datajournalismhandbook.org/">https://datajournalismhandbook.org/</a>
+        </td>
+    </tr>
+</table>
+<!-- <div style="display: flex;">
 <div style="background-color: #36B6E5; flex: 0.02"></div>
 <div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>READING TIP:</strong><br/>
 A good place for next steps on data journalism is the Data Journalism Handbook
 which can be found online at [https://datajournalismhandbook.org/](https://datajournalismhandbook.org/)
 </div>
 </div>
-<br/>
+<br/> -->
 
 
 ## Glossary
