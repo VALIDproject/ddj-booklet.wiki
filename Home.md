@@ -20,7 +20,7 @@ ___
 
 ## Contents
 ### [Preface](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#preface)
-### [Why data journalism?]()
+### [Why data journalism?](https://github.com/VALIDproject/ddj-booklet/wiki/Booklet/#why-data-journalism)
 ### [Where to find inspiring examples of data journalism?]()
 ### [What does successful collaboration in data journalism look like?]()
 ### [What are suitable topics for data journalism projects?]()
