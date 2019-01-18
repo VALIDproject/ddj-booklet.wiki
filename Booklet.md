@@ -301,4 +301,160 @@ skills (in German). Check out the next dates at <a href="https://academy.dossier
 
 
 ## Data Journalism Toolbox
-### Data Sources
+### Data Sourcess
+- The Austrian Social Science Data Archive: [https://aussda.at](https://aussda.at)
+- European Data Portal: [https://www.europeandataportal.eu](https://www.europeandataportal.eu)
+- OECD: [http://stats.oecd.org/](http://stats.oecd.org/)
+- Open Government Data for Austria: [http://data.gv.at](http://data.gv.at)
+- UNHCR: [http://popstats.unhcr.org/en/overview](http://popstats.unhcr.org/en/overview)
+- WHO: [http://www.who.int/gho/en/](http://www.who.int/gho/en/)
+- WikiLeaks: [https://wikileaks.org](https://wikileaks.org)
+- World Bank: [http://data.worldbank.org/](http://data.worldbank.org/)
+
+### Tool Overviews
+- Data Journalism Tools: [https://datajournalism.tools/](https://datajournalism.tools/)
+- Data Libraries: [https://infovis-wiki.net/wiki/Data_Libraries](https://infovis-wiki.net/wiki/Data_Libraries)
+
+### Tools for Data Analysis
+- Microsoft Excel/LibreOffice Calc/Google Spreadsheet
+- Netflower: [http://netflower.fhstp.ac.at/](http://netflower.fhstp.ac.at/)
+- OpenRefine: [http://openrefine.org/](http://openrefine.org/)
+- Breve: [http://hdlab.stanford.edu/breve/](http://hdlab.stanford.edu/breve/)
+- Trifacta Wrangler [https://www.trifacta.com/start-wrangling/](https://www.trifacta.com/start-wrangling/)
+- Orange: [https://orange.biolab.si/](https://orange.biolab.si/)
+- Keshif: [https://keshif.me/](https://keshif.me/)
+
+### Tools for Preparing Data
+- Extracting Data from PDFs: [http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-from-pdfs.html](http://okfnlabs.org/blog/2016/04/19/pdf-tools-extract-text-and-data-from-pdfs.html)
+- Converting popular data formats: [https://www.csvjson.com/](https://www.csvjson.com/)
+
+### Tools for Visualizations
+- Caspio: [https://www.caspio.com/](https://www.caspio.com/)
+- Tableau Software: [https://www.tableau.com](https://www.tableau.com)
+- Datawrapper: [https://www.datawrapper.de/](https://www.datawrapper.de/)
+- RAW Graphics: [https://rawgraphs.io/](https://rawgraphs.io/)
+- Google Fusion Tables: [google.com/fusiontables](google.com/fusiontables)
+- Carto: [https://carto.com/](https://carto.com/)
+- Highcharts: [https://www.highcharts.com](https://www.highcharts.com)
+
+### Training
+- CORRECTIV (in German): [https://correctiv.org/bildung/ddj/datenjournalismus-fuer-lokalreporter/einfuehrung-was-ist-datenjournalismus/](https://correctiv.org/bildung/ddj/datenjournalismus-fuer-lokalreporter/einfuehrung-was-ist-datenjournalismus/)
+- DOSSIER: Academy (in German): [https://academy.dossier.at/](https://academy.dossier.at/)
+- LEARNO.NET: [https://learno.net/courses/doing-journalism-with-data-first-stepsskills-and-tools](https://learno.net/courses/doing-journalism-with-data-first-stepsskills-and-tools)
+- LinkedIn Learning: [https://www.linkedin.com/learning](https://www.linkedin.com/learning)
+- National Institute for Computer Assisted Reporting (NICAR): [https://ire.org](https://ire.org)
+- SAGE Campus: [https://campus.sagepub.com](https://campus.sagepub.com)
+
+<div style="display: flex;">
+<div style="background-color: #36B6E5; flex: 0.02"></div>
+<div style="background-color: #ECEDEC; flex: 0.98; padding: 10px;"><strong>READING TIP:</strong><br/>
+A good place for next steps on data journalism is the Data Journalism Handbook
+which can be found online at [https://datajournalismhandbook.org/](https://datajournalismhandbook.org/)
+</div>
+</div>
+<br/>
+
+
+## Glossary
+**Agile Development** <br/>
+Agile development refers to approaches which should increase transparency and
+flexibility and lead to a faster use of the developed systems in order to minimize risks in the development process. The goal of agile development is to make the development process more flexible and streamlined than is the case with classic process models. An example of such a method is ‘[Scrum](https://www.scrum.org)’.
+
+**Algorithm** <br/>
+An algorithm is a step-by-step recipe for solving a problem or a class of problems. Algorithms consist of many well-defined single steps.
+
+**Crowdsourcing** <br/>
+Crowdsourcing refers to the outsourcing of tasks to a group of users, usually over the Internet. It splits the work among the participants in order to obtain a cumulative result.
+
+**CSS** <br/>
+Cascading Style Sheets, or CSS for short, is a stylesheet language for electronic documents and, together with HTML, one of the main languages of the World Wide Web.
+
+**CSV** <br/>
+The CSV file format stands for comma-separated values and describes the structure of a text file for storing or exchanging simply structured data. In CSV files, tables or a list of lists of different lengths can be displayed.
+
+**Data scraping** <br/>
+Data scraping is a computer technology in which data is extracted from an online
+document and used as input into another program or stored in a structured data file.
+
+**Data Story** <br/>
+Data stories are stories that are data driven. They start from a narrative based on or containing a narrative connected to data. They typically include evidence for the data in the form of graphics or (interactive) data visualizations.
+
+**Freedom of Information Request** <br/>
+Freedom of Information Acts are legal institutions that enable citizens to know what administrative information is held by the government and that the government is obliged to disclose it. This principle has been elaborated in the legislation of some countries (e.g. USA, Great Britain & Australia).
+
+**HTML** <br/>
+The Hypertext Markup Language, abbreviated HTML, is a text-based markup language for structuring digital documents such as texts with hyperlinks, images
+and other content. HTML documents are the basis of the World Wide Web and are
+displayed by web browsers.
+
+**Infographics** <br/>
+Infographics are used for visual communication of concepts, processes or data in
+an image. In addition to the two classical disciplines of text and photo journalism, it is an independent form of journalistic presentation that visually presents information.
+
+**JavaScript** <br/>
+JavaScript (JS) is a script language for evaluating user interactions, modifying, reloading or generating content and thus expands the possibilities of HTML and CSS. JavaScript can be embedded into webpage and executed by browsers.
+
+**JSON** <br/>
+The JavaScript Object Notation, short JSON, is a compact data format in an easily readable text form for the purpose of data exchange between applications.
+
+**NLP** <br/>
+Natural Language Processing: computational linguistics examines how natural language can be algorithmically processed with the help of computers in the form of text or speech data. It is the interface between linguistics and computer science.
+
+**Open Data, Open Government Data** <br/>
+Open data is data that may be used, disseminated and reused by anyone without
+any restrictions. If such data is provided by a government body it is also called ‘Open Government Data’.
+
+**Pageviews, page impressions** <br/>
+Page impressions refer to the number of times a single web page is viewed using a web browser.
+
+**Retention time** <br/>
+Retention time is the amount of time a visitor stays on a particular web page or an entire website. The purpose of web analytics is to provide the website operator with information on how intensively users are interested in the website's content and how user-friendly it is.
+
+**Social network analysis** <br/>
+Social network analysis is an empirical social research method for recording
+and analyzing social relationships and social networks. Social network analysis
+propagates a view of social phenomena that emphasizes their relational character. Connections and interdependencies between units (e.g. persons or organizations) are in the foreground, not their individual attributes and properties.
+
+**SQL** <br/>
+SQL is a database language for defining data structures in relational databases
+and for editing (inserting, modifying, deleting) and querying databases based on
+them.
+
+**Visualization** <br/>
+Visualization refers to the process of transforming data (e.g. numbers or texts) into a graphic or visually comprehensible form.
+
+**Visual Analytics** <br/>
+Visual Analytics is an interdisciplinary approach that combines the advantages of different research areas. The goal of the Visual Analytics method is to gain insights from extremely large and complex datasets. The approach combines the strengths of automatic data analysis with a human's ability to quickly visualize patterns or trends. Through appropriate interaction mechanisms, data can be visually explored and insights gained.
+
+**Wireframe** <br/>
+The term wireframe is used to describe a very early conceptual design of a website or software front end. The design and function do not yet play a role. The focus is on the arrangement of elements and user guidance (UX, user experience).
+
+
+## Resources
+These guidelines are based on the results of the research project VALID - Visual
+Analytics in Data-Driven Journalism. You can find the related documents here:
+[http://www.validproject.at](http://www.validproject.at)
+
+
+## Bibliography
+- Aitamurto, T., Sirkkunen, E., & Lehtonen, P. (2011). Trends in data journalism.[http://virtual.vtt.fi/virtual/nextmedia/Deliverables-2011/D3.2.1.2.B_Hyperlocal_Trends_In%20Data_Journalism.pdf](http://virtual.vtt.fi/virtual/nextmedia/Deliverables-2011/D3.2.1.2.B_Hyperlocal_Trends_In%20Data_Journalism.pdf)
+  
+- Ausserhofer, J., Gutounig, R., Oppermann, M., Matiasek, S., & Goldgruber, E.
+(2017). The datafication of data journalism scholarship: Focal points, methods
+and research propositions for the investigation of data-intensive newswork.
+Journalism. [https://doi.org/10.1177/1464884917700667](https://doi.org/10.1177/1464884917700667)
+
+- Loosen, W., Reimer, J., & De Silva-Schmidt, F. (2017). Data-driven reporting:
+An on-going (r)evolution? An analysis of projects nominated for the Data
+Journalism Awards 2013–2016. Journalism: Theory, Practice & Criticism,
+146488491773569. [https://doi.org/10.1177/1464884917735691](https://doi.org/10.1177/1464884917735691)
+
+- Segel, E., & Heer, J. (2010). Narrative visualization: Telling stories with data. IEEE Transactions on Visualization and Computer Graphics, 16(6), 1139–1148. [https://doi.org/10.1109/TVCG.2010.179](https://doi.org/10.1109/TVCG.2010.179)
+
+<br />
+<br />
+<br />
+<br />
+---
+<center><a href="www.validproject.at">www.validproject.at</a></center>
+---
