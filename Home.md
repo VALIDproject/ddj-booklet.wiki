@@ -11,11 +11,8 @@ Michael Sedlmair | Christina Stoiber
 **Last Updated**:<br/>
 November 2018
 
->This work was supported by the Austrian Ministry for Transport, Innovation
-and Technology (BMVIT) under the ICT of the future program via the VALiD
-project no. 845598.
-
->CC-BY 3.0 AT License
+**Contribute**:<br/>
+If you want to contribute to this booklet or expand it please see the following guidelines for an appropriate introduction: [Contribute](https://github.com/VALIDproject/ddj-booklet/wiki/Contribute)
 ___
 
 ## Contents
