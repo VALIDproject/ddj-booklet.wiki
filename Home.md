@@ -13,6 +13,9 @@ November 2018
 
 **Contribute**:<br/>
 If you want to contribute to this booklet or expand it please see the following guidelines for an appropriate introduction: [Contribute](https://github.com/VALIDproject/ddj-booklet/wiki/Contribute)
+
+**Project Site**:<br/>
+[www.validproject.at](www.validproject.at)
 ___
 
 ## Contents
